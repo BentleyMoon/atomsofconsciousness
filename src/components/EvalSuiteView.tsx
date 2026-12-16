@@ -607,34 +607,44 @@ function CriticalityScatterPlot({ summaries }: { summaries: EvalProfileSummary[]
 
       const candidateOffsets = [
         { dx: 0, dy: -14, anchor: 'middle' as const },
-        { dx: -12, dy: 4, anchor: 'end' as const },
-        { dx: 12, dy: 4, anchor: 'start' as const },
-        { dx: 0, dy: 20, anchor: 'middle' as const },
-        { dx: 12, dy: -16, anchor: 'start' as const },
-        { dx: -12, dy: -16, anchor: 'end' as const },
-        { dx: 12, dy: 18, anchor: 'start' as const },
-        { dx: -12, dy: 18, anchor: 'end' as const },
+        { dx: -14, dy: 4, anchor: 'end' as const },
+        { dx: 14, dy: 4, anchor: 'start' as const },
+        { dx: 0, dy: 22, anchor: 'middle' as const },
+        { dx: 16, dy: -18, anchor: 'start' as const },
+        { dx: -16, dy: -18, anchor: 'end' as const },
+        { dx: 16, dy: 20, anchor: 'start' as const },
+        { dx: -16, dy: 20, anchor: 'end' as const },
+        { dx: 26, dy: -30, anchor: 'start' as const },
+        { dx: -26, dy: -30, anchor: 'end' as const },
+        { dx: 26, dy: 30, anchor: 'start' as const },
+        { dx: -26, dy: 30, anchor: 'end' as const },
       ];
 
-      let chosen = { lx: cx, ly: cy - 14, anchor: 'middle' as 'start' | 'middle' | 'end' };
+      let chosen = { lx: cx + 16, ly: cy + 20, anchor: 'start' as 'start' | 'middle' | 'end' };
+      let placed = false;
       for (const off of candidateOffsets) {
         const lx = cx + off.dx;
         const ly = cy + off.dy;
         const left = off.anchor === 'start' ? lx : off.anchor === 'end' ? lx - estW : lx - estW / 2;
         const right = left + estW;
-        if (left < 44 || right > w - 12 || ly < 16 || ly > h - 32) continue;
+        if (left < 44 || right > w - 12 || ly < 14 || ly > h - 30) continue;
 
         const collidesLabel = placedLabels.some(
-          (b) => !(right < b.x || left > b.x + b.w || ly - estH > b.y || ly < b.y - b.h),
+          (b) => !(right + 4 < b.x || left - 4 > b.x + b.w || ly - estH - 3 > b.y || ly + 3 < b.y - b.h),
         );
         const collidesDot = allDots.some(
-          (d) => d.cx + 9 >= left && d.cx - 9 <= right && d.cy + 9 >= ly - estH && d.cy - 9 <= ly,
+          (d) => d.cx + 10 >= left && d.cx - 10 <= right && d.cy + 10 >= ly - estH && d.cy - 10 <= ly,
         );
         if (!collidesLabel && !collidesDot) {
           chosen = { lx, ly, anchor: off.anchor };
           placedLabels.push({ x: left, y: ly, w: estW, h: estH });
+          placed = true;
           break;
         }
+      }
+      if (!placed) {
+        const fallbackLeft = chosen.lx;
+        placedLabels.push({ x: fallbackLeft, y: chosen.ly, w: estW, h: estH });
       }
 
       return { s, cx, cy, text, ...chosen };
