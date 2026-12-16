@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/atomsofconsciousness",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/atomsofconsciousness/(.*)",
+      "destination": "/$1"
+    }
+  ]
+}
