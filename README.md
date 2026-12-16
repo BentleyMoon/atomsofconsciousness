@@ -1,7 +1,10 @@
 # Between the Atoms of Consciousness
 
+> *Built and open-sourced randomly at a Google event on their PC (December 16, 2026).*
+
 **Live App:** https://bentleymoon.github.io/atomsofconsciousness/  
-**Open-Source Repository:** https://github.com/BentleyMoon/atomsofconsciousness
+**Open-Source Repository:** https://github.com/BentleyMoon/atomsofconsciousness  
+**Immediate Empirical Eval Data:** [`data/eval-benchmark-report.md`](./data/eval-benchmark-report.md) · [`data/eval-benchmark-results.json`](./data/eval-benchmark-results.json) · [`data/neurochemical-presets-and-architecture.json`](./data/neurochemical-presets-and-architecture.json)
 
 An interactive open-source neuromorphic architecture observatory and simulated-world research benchmark combining **Ray Kurzweil's Pattern Recognition Theory of Mind (PRTM)** from *How to Create a Mind* with **anatomical cortical laminar structure** and **biophysical neurochemistry**.
 
