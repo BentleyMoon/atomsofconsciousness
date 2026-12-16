@@ -1,0 +1,4 @@
+/atomsofconsciousness/assets/*  /assets/:splat  200
+/atomsofconsciousness/atomsofconsciousness-source.zip  /atomsofconsciousness-source.zip  200
+/atomsofconsciousness  /index.html  200
+/atomsofconsciousness/*  /index.html  200
