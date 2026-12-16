@@ -1,0 +1,3055 @@
+{
+  "project": "Between the Atoms of Consciousness",
+  "originNote": "Built and open-sourced randomly at a Google event on their PC.",
+  "generatedAt": "2026-12-16T21:06:37.920Z",
+  "anatomicalModulesCount": 34,
+  "synapticPathwaysCount": 209,
+  "presets": [
+    {
+      "id": "critical-flow",
+      "name": "Critical Edge-of-Chaos",
+      "subtitle": "Optimal homeostatic balance (σ ≈ 1.0)",
+      "clinicalNote": "Balanced Glu/GABA E:I ratio with high cholinergic precision, phasic VTA dopamine gating, and adaptive locus coeruleus gain — maximizing dynamical range and mathematical reasoning.",
+      "color": "#38bdf8",
+      "state": {
+        "glutamate": 0.62,
+        "gaba": 0.58,
+        "dopamine": 0.68,
+        "acetylcholine": 0.74,
+        "norepinephrine": 0.54,
+        "serotonin": 0.66,
+        "atpBudget": 0.92,
+        "mgBlock": 0.68,
+        "homeostasisEnabled": true,
+        "topDownFeedbackGain": 0.78,
+        "lateralInhibitionGain": 0.72,
+        "hippocampalConsolidation": true
+      }
+    },
+    {
+      "id": "mathematical-eureka",
+      "name": "Deep Mathematical Insight",
+      "subtitle": "High 5-HT horizon + theta-gamma binding",
+      "clinicalNote": "Elevated serotonin sustains deep multi-step deductive lookahead while strong top-down PRTM expectations and hippocampal chunking drive creative theorem discovery.",
+      "color": "#fbbf24",
+      "state": {
+        "glutamate": 0.65,
+        "gaba": 0.61,
+        "dopamine": 0.82,
+        "acetylcholine": 0.84,
+        "norepinephrine": 0.48,
+        "serotonin": 0.84,
+        "atpBudget": 0.95,
+        "mgBlock": 0.72,
+        "homeostasisEnabled": true,
+        "topDownFeedbackGain": 0.88,
+        "lateralInhibitionGain": 0.78,
+        "hippocampalConsolidation": true
+      }
+    },
+    {
+      "id": "divergent-exploration",
+      "name": "High-NE Divergent Search",
+      "subtitle": "Elevated locus coeruleus exploration",
+      "clinicalNote": "High tonic norepinephrine flattens neural gain and lowers lateral GABA inhibition, promoting broad hypothesis jumps to escape combinatorial local minima.",
+      "color": "#fb7185",
+      "state": {
+        "glutamate": 0.68,
+        "gaba": 0.48,
+        "dopamine": 0.64,
+        "acetylcholine": 0.62,
+        "norepinephrine": 0.86,
+        "serotonin": 0.42,
+        "atpBudget": 0.86,
+        "mgBlock": 0.58,
+        "homeostasisEnabled": false,
+        "topDownFeedbackGain": 0.52,
+        "lateralInhibitionGain": 0.44,
+        "hippocampalConsolidation": true
+      }
+    },
+    {
+      "id": "hyper-glutamatergic",
+      "name": "Excitotoxic Hyper-Synchrony",
+      "subtitle": "Low GABA / high Glutamate (σ > 1.35)",
+      "clinicalNote": "Loss of GABAergic basket-cell inhibition unleashes supercritical spike avalanches, spurious pattern matches, NMDA Ca2+ overload, and degraded proof precision.",
+      "color": "#f97316",
+      "state": {
+        "glutamate": 0.94,
+        "gaba": 0.18,
+        "dopamine": 0.72,
+        "acetylcholine": 0.55,
+        "norepinephrine": 0.82,
+        "serotonin": 0.25,
+        "atpBudget": 0.64,
+        "mgBlock": 0.28,
+        "homeostasisEnabled": false,
+        "topDownFeedbackGain": 0.9,
+        "lateralInhibitionGain": 0.14,
+        "hippocampalConsolidation": true
+      }
+    },
+    {
+      "id": "dopamine-depleted",
+      "name": "Dopaminergic Depletion",
+      "subtitle": "Impaired 3-factor STDP & BG gating",
+      "clinicalNote": "Severely reduced VTA/SNc dopamine blunts reward prediction error (RPE) credit assignment and freezes Basal Ganglia action selection, stalling hypothesis convergence.",
+      "color": "#94a3b8",
+      "state": {
+        "glutamate": 0.56,
+        "gaba": 0.68,
+        "dopamine": 0.11,
+        "acetylcholine": 0.62,
+        "norepinephrine": 0.36,
+        "serotonin": 0.52,
+        "atpBudget": 0.82,
+        "mgBlock": 0.74,
+        "homeostasisEnabled": false,
+        "topDownFeedbackGain": 0.65,
+        "lateralInhibitionGain": 0.74,
+        "hippocampalConsolidation": true
+      }
+    },
+    {
+      "id": "feedforward-lesion",
+      "name": "Kurzweil Feedback Lesion",
+      "subtitle": "Ablated L1/L6 top-down PRTM priors",
+      "clinicalNote": "Severs cortico-cortical top-down feedback fibers. Columns can no longer broadcast contextual expectations downward, impairing noisy physics recognition and proof planning.",
+      "color": "#a78bfa",
+      "state": {
+        "glutamate": 0.62,
+        "gaba": 0.58,
+        "dopamine": 0.66,
+        "acetylcholine": 0.72,
+        "norepinephrine": 0.54,
+        "serotonin": 0.64,
+        "atpBudget": 0.9,
+        "mgBlock": 0.68,
+        "homeostasisEnabled": true,
+        "topDownFeedbackGain": 0,
+        "lateralInhibitionGain": 0.72,
+        "hippocampalConsolidation": false
+      }
+    },
+    {
+      "id": "metabolic-fatigue",
+      "name": "Metabolic ATP Exhaustion",
+      "subtitle": "Astrocytic glycogen depletion",
+      "clinicalNote": "Low ATP reserve elevates adenosine suppression and restricts spiking frequency, forcing subcritical sparse activity (σ < 0.72) and premature solver termination.",
+      "color": "#a3e635",
+      "state": {
+        "glutamate": 0.44,
+        "gaba": 0.72,
+        "dopamine": 0.38,
+        "acetylcholine": 0.35,
+        "norepinephrine": 0.22,
+        "serotonin": 0.58,
+        "atpBudget": 0.24,
+        "mgBlock": 0.82,
+        "homeostasisEnabled": false,
+        "topDownFeedbackGain": 0.45,
+        "lateralInhibitionGain": 0.65,
+        "hippocampalConsolidation": true
+      }
+    }
+  ],
+  "worldProblems": [
+    {
+      "id": "phys-damped-osc",
+      "domain": "symbolic-physics",
+      "title": "Damped Harmonic Oscillator ODE",
+      "subtitle": "Second-order dissipative linear dynamics",
+      "difficulty": "Graduate",
+      "description": "The simulated world runs a noisy damped mechanical oscillator. Discover the exact sparse differential law governing acceleration ẍ(t) from state observations.",
+      "targetObjective": "Identify exact basis terms {x, v} and recover coefficients within R² ≥ 0.96",
+      "groundTruthFormula": "ẍ = -2.25·x - 0.35·v",
+      "maxSteps": 44,
+      "config": {
+        "systemType": "damped-oscillator",
+        "basisNames": [
+          "x",
+          "v",
+          "x²",
+          "x³",
+          "sin(x)",
+          "x·v"
+        ],
+        "trueWeights": [
+          -2.25,
+          -0.35,
+          0,
+          0,
+          0,
+          0
+        ],
+        "noiseStd": 0.045
+      }
+    },
+    {
+      "id": "phys-orbital",
+      "domain": "symbolic-physics",
+      "title": "Inverse-Square Orbital Gravity",
+      "subtitle": "Central-force radial law discovery",
+      "difficulty": "Frontier",
+      "description": "Observe radial accelerations of test probes orbiting an unknown dark mass across eccentric trajectories. Isolate the true inverse-square force law amid rational distractors.",
+      "targetObjective": "Isolate 1/r² motif with GABA sparsity pruning and achieve R² ≥ 0.95",
+      "groundTruthFormula": "a(r) = -4.50·r⁻²",
+      "maxSteps": 48,
+      "config": {
+        "systemType": "orbital-gravity",
+        "basisNames": [
+          "1/r",
+          "1/r²",
+          "1/r³",
+          "r",
+          "ln(r)",
+          "cos(r)"
+        ],
+        "trueWeights": [
+          0,
+          -4.5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "noiseStd": 0.055
+      }
+    },
+    {
+      "id": "phys-hamiltonian",
+      "domain": "symbolic-physics",
+      "title": "Nonlinear Pendulum Hamiltonian",
+      "subtitle": "Conserved energy invariant discovery",
+      "difficulty": "Grand Challenge",
+      "description": "From large-amplitude chaotic-boundary pendulum swings, synthesize the exact conserved total mechanical energy functional H(θ, ω).",
+      "targetObjective": "Recover kinetic + cosine potential terms {ω², cos(θ)} with R² ≥ 0.95",
+      "groundTruthFormula": "H(θ,ω) = 0.50·ω² - 3.20·cos(θ)",
+      "maxSteps": 52,
+      "config": {
+        "systemType": "pendulum-hamiltonian",
+        "basisNames": [
+          "ω²",
+          "cos(θ)",
+          "θ²",
+          "sin(θ)",
+          "ω·θ",
+          "θ⁴"
+        ],
+        "trueWeights": [
+          0.5,
+          -3.2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "noiseStd": 0.06
+      }
+    },
+    {
+      "id": "proof-euler",
+      "domain": "math-proof",
+      "title": "Euler Planar Graph Invariant",
+      "subtitle": "Topological induction: V − E + F = 2",
+      "difficulty": "Graduate",
+      "description": "Derive Euler’s polyhedral invariant for any connected planar graph by chaining spanning-tree base invariants with cycle-edge face splits while pruning dead-end graph rewrites.",
+      "targetObjective": "Synthesize verified 5-step formal proof tree to V − E + F = 2 (Q.E.D.)",
+      "groundTruthFormula": "∀ connected planar G: V − E + F = 2",
+      "maxSteps": 16,
+      "config": {
+        "premise": "Given connected planar graph G = (V, E) embedded in ℝ² with F faces",
+        "goalStatement": "V − E + F = 2  (Q.E.D.)",
+        "targetDepth": 5,
+        "rules": [
+          {
+            "id": "eu-1",
+            "fromDepth": 0,
+            "toDepth": 1,
+            "statement": "Decompose G into spanning tree T (V vertices, V−1 edges) + k cycle chords",
+            "rule": "Spanning Tree Extraction",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.65
+          },
+          {
+            "id": "eu-d1",
+            "fromDepth": 0,
+            "toDepth": 1,
+            "statement": "Bound sum of degrees Σ deg(v) = 2E via handshaking lemma",
+            "rule": "Handshaking Lemma (Dead-End)",
+            "isOnSolutionPath": false,
+            "localAttractiveness": 0.84
+          },
+          {
+            "id": "eu-2",
+            "fromDepth": 1,
+            "toDepth": 2,
+            "statement": "Base tree T has no cycles ⇒ F(T) = 1 exterior face, E(T) = V − 1",
+            "rule": "Acyclic Face Lemma",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.72
+          },
+          {
+            "id": "eu-d2",
+            "fromDepth": 1,
+            "toDepth": 2,
+            "statement": "Compute chromatic polynomial χ(T, λ) = λ(λ−1)^(V−1)",
+            "rule": "Chromatic Expansion (Off-Path)",
+            "isOnSolutionPath": false,
+            "localAttractiveness": 0.78
+          },
+          {
+            "id": "eu-3",
+            "fromDepth": 2,
+            "toDepth": 3,
+            "statement": "Verify base invariant on T: V − (V − 1) + 1 = 2",
+            "rule": "Algebraic Base Verification",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.8
+          },
+          {
+            "id": "eu-4",
+            "fromDepth": 3,
+            "toDepth": 4,
+            "statement": "Adding each planar chord eᵢ connects 2 vertices on same face ⇒ ΔE=+1, ΔF=+1",
+            "rule": "Jordan Curve Face-Split",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.74
+          },
+          {
+            "id": "eu-d4",
+            "fromDepth": 3,
+            "toDepth": 4,
+            "statement": "Apply dual graph G* vertex-face swap without cardinality closure",
+            "rule": "Unclosed Dual Transform (Off-Path)",
+            "isOnSolutionPath": false,
+            "localAttractiveness": 0.82
+          },
+          {
+            "id": "eu-5",
+            "fromDepth": 4,
+            "toDepth": 5,
+            "statement": "Δ(V − E + F) = 0 − 1 + 1 = 0 across all k chords ⇒ V − E + F = 2 (Q.E.D.)",
+            "rule": "Inductive Invariant Closure",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.92
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-modular",
+      "domain": "math-proof",
+      "title": "Cubic Modular Congruence Theorem",
+      "subtitle": "Number theory: ∀n ∈ ℤ, 6 ∣ (n³ − n)",
+      "difficulty": "Frontier",
+      "description": "Prove that n³ − n is divisible by 6 for every integer n by combining algebraic factorization, consecutive-residue pigeonhole lemmas, and coprime multiplicative closure.",
+      "targetObjective": "Complete verified 5-step deductive chain proving n³ − n ≡ 0 (mod 6)",
+      "groundTruthFormula": "∀n ∈ ℤ: n³ − n ≡ 0 (mod 6)",
+      "maxSteps": 17,
+      "config": {
+        "premise": "Let n ∈ ℤ be an arbitrary integer; evaluate P(n) = n³ − n",
+        "goalStatement": "6 ∣ (n³ − n), i.e., n³ − n ≡ 0 (mod 6)  (Q.E.D.)",
+        "targetDepth": 5,
+        "rules": [
+          {
+            "id": "mod-1",
+            "fromDepth": 0,
+            "toDepth": 1,
+            "statement": "Factor polynomial: n³ − n = n(n² − 1) = (n − 1)·n·(n + 1)",
+            "rule": "Difference-of-Squares Factorization",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.7
+          },
+          {
+            "id": "mod-d1",
+            "fromDepth": 0,
+            "toDepth": 1,
+            "statement": "Expand binomial (n+1)³ − n³ = 3n² + 3n + 1",
+            "rule": "Forward Difference (Distractor)",
+            "isOnSolutionPath": false,
+            "localAttractiveness": 0.86
+          },
+          {
+            "id": "mod-2",
+            "fromDepth": 1,
+            "toDepth": 2,
+            "statement": "Among consecutive integers {n−1, n}, one is even ⇒ 2 ∣ (n−1)n(n+1)",
+            "rule": "Parity Residue Lemma (mod 2)",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.76
+          },
+          {
+            "id": "mod-3",
+            "fromDepth": 2,
+            "toDepth": 3,
+            "statement": "Three consecutive integers cover {0,1,2} mod 3 ⇒ 3 ∣ (n−1)n(n+1)",
+            "rule": "Complete Residue System (mod 3)",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.75
+          },
+          {
+            "id": "mod-d3",
+            "fromDepth": 2,
+            "toDepth": 3,
+            "statement": "Check Fermat Little Theorem n⁵ ≡ n (mod 5) (irrelevant modulus)",
+            "rule": "Wrong Prime Modulus (Dead-End)",
+            "isOnSolutionPath": false,
+            "localAttractiveness": 0.81
+          },
+          {
+            "id": "mod-4",
+            "fromDepth": 3,
+            "toDepth": 4,
+            "statement": "Since gcd(2, 3) = 1, apply coprime divisibility: (2·3) ∣ P(n)",
+            "rule": "Euclid Coprime Product Lemma",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.82
+          },
+          {
+            "id": "mod-5",
+            "fromDepth": 4,
+            "toDepth": 5,
+            "statement": "Therefore 6 ∣ (n³ − n) ⇒ n³ − n ≡ 0 (mod 6) ∀n ∈ ℤ (Q.E.D.)",
+            "rule": "Universal Congruence Q.E.D.",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.94
+          }
+        ]
+      }
+    },
+    {
+      "id": "proof-cauchy",
+      "domain": "math-proof",
+      "title": "Cauchy-Schwarz Inner Product Bound",
+      "subtitle": "Hilbert space geometry: |⟨u,v⟩| ≤ ‖u‖·‖v‖",
+      "difficulty": "Grand Challenge",
+      "description": "Construct the canonical quadratic-form discriminant proof of the Cauchy-Schwarz inequality over real inner-product spaces without circular norm assumptions.",
+      "targetObjective": "Derive |⟨u, v⟩| ≤ ‖u‖·‖v‖ via positive-definite quadratic discriminant",
+      "groundTruthFormula": "|⟨u, v⟩| ≤ ‖u‖·‖v‖",
+      "maxSteps": 18,
+      "config": {
+        "premise": "Let u, v ∈ V be vectors in real inner-product space (V, ⟨·,·⟩) with v ≠ 0",
+        "goalStatement": "|⟨u, v⟩| ≤ ‖u‖·‖v‖  (Q.E.D.)",
+        "targetDepth": 5,
+        "rules": [
+          {
+            "id": "cs-1",
+            "fromDepth": 0,
+            "toDepth": 1,
+            "statement": "Define parametric vector norm q(t) = ⟨u − t·v, u − t·v⟩ ≥ 0 ∀t ∈ ℝ",
+            "rule": "Positive-Definiteness Axiom",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.64
+          },
+          {
+            "id": "cs-d1",
+            "fromDepth": 0,
+            "toDepth": 1,
+            "statement": "Apply triangle inequality ‖u+v‖ ≤ ‖u‖ + ‖v‖ (circular dependence!)",
+            "rule": "Circular Triangle Bound (Invalid)",
+            "isOnSolutionPath": false,
+            "localAttractiveness": 0.88
+          },
+          {
+            "id": "cs-2",
+            "fromDepth": 1,
+            "toDepth": 2,
+            "statement": "Expand by bilinearity: q(t) = ‖v‖²·t² − 2⟨u,v⟩·t + ‖u‖² ≥ 0",
+            "rule": "Bilinear Symmetric Expansion",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.74
+          },
+          {
+            "id": "cs-3",
+            "fromDepth": 2,
+            "toDepth": 3,
+            "statement": "Evaluate at critical point t* = ⟨u,v⟩ / ‖v‖² (or require discriminant Δ ≤ 0)",
+            "rule": "Quadratic Discriminant Condition",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.72
+          },
+          {
+            "id": "cs-d3",
+            "fromDepth": 2,
+            "toDepth": 3,
+            "statement": "Substitute t = 1 ⇒ ‖v‖² − 2⟨u,v⟩ + ‖u‖² ≥ 0 (weak AM-GM only)",
+            "rule": "Suboptimal Specialization (Dead-End)",
+            "isOnSolutionPath": false,
+            "localAttractiveness": 0.83
+          },
+          {
+            "id": "cs-4",
+            "fromDepth": 3,
+            "toDepth": 4,
+            "statement": "Δ = 4⟨u,v⟩² − 4‖u‖²‖v‖² ≤ 0 ⇒ ⟨u,v⟩² ≤ ‖u‖²·‖v‖²",
+            "rule": "Algebraic Cancellation (4 > 0)",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.85
+          },
+          {
+            "id": "cs-5",
+            "fromDepth": 4,
+            "toDepth": 5,
+            "statement": "Take principal square roots ⇒ |⟨u, v⟩| ≤ ‖u‖·‖v‖ (Q.E.D.)",
+            "rule": "Monotonic Square Root Closure",
+            "isOnSolutionPath": true,
+            "localAttractiveness": 0.94
+          }
+        ]
+      }
+    },
+    {
+      "id": "causal-slit",
+      "domain": "causal-world",
+      "title": "Dual-Slit Constructive Wave Focus",
+      "subtitle": "Phase-coherent beamforming across barriers",
+      "difficulty": "Graduate",
+      "description": "In a 14×14 physical wave world split by an absorbing baffle wall, position and phase-align 2 coherent emitters via counterfactual world-model rollouts to maximize energy at focal cavity (11, 7).",
+      "targetObjective": "Reach ≥ 80% target focal coherence through barrier slits",
+      "groundTruthFormula": "Phase-matched emitters routed through y∈{3,4,9,10} slits → I(11,7) ≥ 0.80",
+      "maxSteps": 36,
+      "config": {
+        "gridSize": 14,
+        "barriers": [
+          {
+            "x": 6,
+            "y": 0
+          },
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 6,
+            "y": 2
+          },
+          {
+            "x": 6,
+            "y": 5
+          },
+          {
+            "x": 6,
+            "y": 6
+          },
+          {
+            "x": 6,
+            "y": 7
+          },
+          {
+            "x": 6,
+            "y": 8
+          },
+          {
+            "x": 6,
+            "y": 11
+          },
+          {
+            "x": 6,
+            "y": 12
+          },
+          {
+            "x": 6,
+            "y": 13
+          }
+        ],
+        "targets": [
+          {
+            "x": 11,
+            "y": 7,
+            "targetVal": 1
+          }
+        ],
+        "numProbes": 2,
+        "wavelength": 3.4
+      }
+    },
+    {
+      "id": "causal-bipartite",
+      "domain": "causal-world",
+      "title": "Bipartite Resonant Cavity Coupling",
+      "subtitle": "Simultaneous dual-target interference synthesis",
+      "difficulty": "Frontier",
+      "description": "Coordinate 3 wave emitters around staggered refractive pillars to simultaneously excite two spatially separated resonant cavities at (11, 3) and (11, 10).",
+      "targetObjective": "Achieve ≥ 82% combined dual-cavity coherence",
+      "groundTruthFormula": "3-emitter phase lattice coupling (11,3) & (11,10)",
+      "maxSteps": 48,
+      "config": {
+        "gridSize": 14,
+        "barriers": [
+          {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 5,
+            "y": 5
+          },
+          {
+            "x": 5,
+            "y": 6
+          },
+          {
+            "x": 5,
+            "y": 7
+          },
+          {
+            "x": 5,
+            "y": 8
+          },
+          {
+            "x": 5,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 2
+          },
+          {
+            "x": 8,
+            "y": 6
+          },
+          {
+            "x": 8,
+            "y": 7
+          },
+          {
+            "x": 8,
+            "y": 11
+          },
+          {
+            "x": 8,
+            "y": 12
+          }
+        ],
+        "targets": [
+          {
+            "x": 11,
+            "y": 3,
+            "targetVal": 1
+          },
+          {
+            "x": 11,
+            "y": 10,
+            "targetVal": 1
+          }
+        ],
+        "numProbes": 3,
+        "wavelength": 3.2
+      }
+    },
+    {
+      "id": "causal-antinode",
+      "domain": "causal-world",
+      "title": "Destructive Anti-Node Shielding",
+      "subtitle": "Simultaneous constructive peak + null cancellation",
+      "difficulty": "Grand Challenge",
+      "description": "Engineer an interference pattern that concentrates high wave intensity at sensor (10, 9) while creating a destructive phase-cancellation null at sensitive detector (10, 4).",
+      "targetObjective": "Maximize contrast I(10,9) → 1.0 while suppressing I(10,4) → 0.0",
+      "groundTruthFormula": "Constructive Δφ=0 at (10,9) ∧ Destructive Δφ=π at (10,4)",
+      "maxSteps": 52,
+      "config": {
+        "gridSize": 14,
+        "barriers": [
+          {
+            "x": 6,
+            "y": 5
+          },
+          {
+            "x": 6,
+            "y": 6
+          },
+          {
+            "x": 6,
+            "y": 7
+          },
+          {
+            "x": 6,
+            "y": 8
+          }
+        ],
+        "targets": [
+          {
+            "x": 10,
+            "y": 9,
+            "targetVal": 1
+          },
+          {
+            "x": 10,
+            "y": 4,
+            "targetVal": 0
+          }
+        ],
+        "numProbes": 3,
+        "wavelength": 3.6
+      }
+    },
+    {
+      "id": "opt-hp-14",
+      "domain": "combinatorial-opt",
+      "title": "2D HP Protein Lattice Folding (14-mer)",
+      "subtitle": "NP-hard hydrophobic core energy minimization",
+      "difficulty": "Graduate",
+      "description": "Fold a 14-residue Hydrophobic-Polar (HP) heteropolymer on a 2D square lattice into a self-avoiding conformation maximizing non-bonded H–H contacts via NE-driven conformational tunneling.",
+      "targetObjective": "Reach folded hydrophobic core energy E ≤ −5 (optimal E* = −6)",
+      "groundTruthFormula": "Min-Energy Self-Avoiding Fold E* = −6 H–H contacts",
+      "maxSteps": 50,
+      "config": {
+        "mode": "hp-folding",
+        "sequence": [
+          "H",
+          "H",
+          "P",
+          "H",
+          "P",
+          "H",
+          "H",
+          "P",
+          "H",
+          "H",
+          "P",
+          "H",
+          "P",
+          "H"
+        ],
+        "optimalEnergy": -6
+      }
+    },
+    {
+      "id": "opt-hp-16",
+      "domain": "combinatorial-opt",
+      "title": "Rugged HP Protein Core (16-mer)",
+      "subtitle": "Kinetic trap escape in biophysical folding",
+      "difficulty": "Frontier",
+      "description": "Navigate a deeper 16-mer HP energy landscape riddled with local hydrophobic traps. Tests adaptive Locus Coeruleus exploration bursts paired with 5-HT native-core stabilization.",
+      "targetObjective": "Discover compact self-avoiding fold with E ≤ −6 (optimal E* = −7)",
+      "groundTruthFormula": "Compact Hydrophobic Core E* = −7 H–H contacts",
+      "maxSteps": 56,
+      "config": {
+        "mode": "hp-folding",
+        "sequence": [
+          "H",
+          "H",
+          "P",
+          "H",
+          "H",
+          "P",
+          "H",
+          "P",
+          "H",
+          "H",
+          "P",
+          "H",
+          "P",
+          "H",
+          "H",
+          "H"
+        ],
+        "optimalEnergy": -7
+      }
+    },
+    {
+      "id": "opt-3sat",
+      "domain": "combinatorial-opt",
+      "title": "Phase-Transition 3-SAT Solver",
+      "subtitle": "Critical constraint satisfaction (10 vars · 44 clauses, α=4.4)",
+      "difficulty": "Grand Challenge",
+      "description": "Solve a tightly constrained 3-SAT instance right at the algorithmic phase transition (α = 4.4) using spiking lateral-inhibition conflict clauses and dopamine-reinforced variable flips.",
+      "targetObjective": "Satisfy 44 / 44 Boolean clauses (100% zero-conflict ground state)",
+      "groundTruthFormula": "44/44 clauses SAT · E(assignment) = 0 conflicts",
+      "maxSteps": 46,
+      "config": {
+        "mode": "sat-3",
+        "numVars": 10,
+        "plantedSolution": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "clauses": [
+          [
+            1,
+            2,
+            -3
+          ],
+          [
+            -1,
+            -2,
+            -4
+          ],
+          [
+            -2,
+            3,
+            -6
+          ],
+          [
+            2,
+            5,
+            4
+          ],
+          [
+            -3,
+            5,
+            -6
+          ],
+          [
+            1,
+            -4,
+            -6
+          ],
+          [
+            2,
+            7,
+            8
+          ],
+          [
+            -4,
+            7,
+            -9
+          ],
+          [
+            5,
+            -8,
+            -10
+          ],
+          [
+            -1,
+            5,
+            10
+          ],
+          [
+            -3,
+            7,
+            -8
+          ],
+          [
+            -6,
+            7,
+            10
+          ],
+          [
+            -1,
+            -2,
+            5
+          ],
+          [
+            -1,
+            -4,
+            6
+          ],
+          [
+            2,
+            -3,
+            9
+          ],
+          [
+            -4,
+            -7,
+            -10
+          ],
+          [
+            5,
+            -6,
+            -8
+          ],
+          [
+            -5,
+            7,
+            8
+          ],
+          [
+            -1,
+            -6,
+            9
+          ],
+          [
+            -2,
+            -4,
+            8
+          ],
+          [
+            -3,
+            5,
+            10
+          ],
+          [
+            2,
+            -6,
+            -9
+          ],
+          [
+            -4,
+            5,
+            9
+          ],
+          [
+            -3,
+            -6,
+            10
+          ],
+          [
+            -1,
+            7,
+            -8
+          ],
+          [
+            2,
+            5,
+            10
+          ],
+          [
+            -3,
+            4,
+            7
+          ],
+          [
+            -6,
+            -9,
+            10
+          ],
+          [
+            -1,
+            3,
+            8
+          ],
+          [
+            -4,
+            6,
+            -9
+          ],
+          [
+            2,
+            -7,
+            -10
+          ],
+          [
+            3,
+            5,
+            8
+          ],
+          [
+            -1,
+            4,
+            5
+          ],
+          [
+            7,
+            8,
+            9
+          ],
+          [
+            -1,
+            2,
+            4
+          ],
+          [
+            -3,
+            -4,
+            -5
+          ],
+          [
+            5,
+            6,
+            7
+          ],
+          [
+            -6,
+            8,
+            9
+          ],
+          [
+            -7,
+            -9,
+            10
+          ],
+          [
+            1,
+            -5,
+            -10
+          ],
+          [
+            2,
+            -4,
+            6
+          ],
+          [
+            -2,
+            -3,
+            -8
+          ],
+          [
+            3,
+            -4,
+            9
+          ],
+          [
+            -5,
+            -6,
+            -7
+          ]
+        ]
+      }
+    }
+  ],
+  "anatomicalModules": [
+    {
+      "id": "t0-signal",
+      "name": "Thalamic Time-Series Relay",
+      "shortLabel": "LGN-T",
+      "tier": 0,
+      "isSubcortical": false,
+      "anatomyRegion": "Lateral Geniculate / Pulvinar",
+      "role": "Transduces noisy dynamical trajectories & physical measurements into spike trains",
+      "invarianceScale": 0.22,
+      "threshold": 0.42
+    },
+    {
+      "id": "t0-spatial",
+      "name": "Spatial Field Transducer",
+      "shortLabel": "TRN-XY",
+      "tier": 0,
+      "isSubcortical": false,
+      "anatomyRegion": "Thalamic Reticular Nucleus",
+      "role": "Encodes 2D spatial fields, barriers, wave amplitudes & local gradients",
+      "invarianceScale": 0.24,
+      "threshold": 0.44
+    },
+    {
+      "id": "t0-symbol",
+      "name": "Symbolic Lexicon Relay",
+      "shortLabel": "SYM-IN",
+      "tier": 0,
+      "isSubcortical": false,
+      "anatomyRegion": "Ventral Anterior Thalamus",
+      "role": "Ingests mathematical tokens, quantifiers, clauses & graph incidences",
+      "invarianceScale": 0.25,
+      "threshold": 0.42
+    },
+    {
+      "id": "t0-topo",
+      "name": "Lattice & Topology Sensor",
+      "shortLabel": "TOP-IN",
+      "tier": 0,
+      "isSubcortical": false,
+      "anatomyRegion": "Mediodorsal Thalamus",
+      "role": "Samples polymer residues, lattice contacts & graph adjacency matrices",
+      "invarianceScale": 0.28,
+      "threshold": 0.45
+    },
+    {
+      "id": "t0-error",
+      "name": "Interoceptive Error Bus",
+      "shortLabel": "ERR-TH",
+      "tier": 0,
+      "isSubcortical": false,
+      "anatomyRegion": "Intralaminar Thalamus",
+      "role": "Broadcasts world residual mismatch & metabolic energy feedback",
+      "invarianceScale": 0.3,
+      "threshold": 0.4
+    },
+    {
+      "id": "t0-clock",
+      "name": "Oscillatory Pacemaker",
+      "shortLabel": "PAC-θ",
+      "tier": 0,
+      "isSubcortical": false,
+      "anatomyRegion": "Medial Septum / Thalamus",
+      "role": "Coordinates theta-gamma phase synchronization across distributed columns",
+      "invarianceScale": 0.35,
+      "threshold": 0.38
+    },
+    {
+      "id": "t1-deriv",
+      "name": "Derivative & Slope Column",
+      "shortLabel": "dx/dt",
+      "tier": 1,
+      "isSubcortical": false,
+      "anatomyRegion": "Primary Cortex · Column C1",
+      "role": "Recognizes 1st/2nd temporal derivatives, curvature & damping envelopes",
+      "invarianceScale": 0.38,
+      "threshold": 0.48
+    },
+    {
+      "id": "t1-periodic",
+      "name": "Harmonic & Phase Column",
+      "shortLabel": "sin/ω",
+      "tier": 1,
+      "isSubcortical": false,
+      "anatomyRegion": "Primary Cortex · Column C2",
+      "role": "Detects periodic oscillations, phase shifts & constructive interference",
+      "invarianceScale": 0.42,
+      "threshold": 0.47
+    },
+    {
+      "id": "t1-algebra",
+      "name": "Algebraic Term Recognizer",
+      "shortLabel": "POLY",
+      "tier": 1,
+      "isSubcortical": false,
+      "anatomyRegion": "Primary Symbolic · Column C3",
+      "role": "Identifies monomials, factorizations, modular residues & inequalities",
+      "invarianceScale": 0.44,
+      "threshold": 0.48
+    },
+    {
+      "id": "t1-logic",
+      "name": "Clause & Predicate Column",
+      "shortLabel": "LOGIC",
+      "tier": 1,
+      "isSubcortical": false,
+      "anatomyRegion": "Primary Symbolic · Column C4",
+      "role": "Detects logical premises, quantifier scopes & violated SAT literals",
+      "invarianceScale": 0.4,
+      "threshold": 0.46
+    },
+    {
+      "id": "t1-energy",
+      "name": "Contact & Potential Column",
+      "shortLabel": "E-POT",
+      "tier": 1,
+      "isSubcortical": false,
+      "anatomyRegion": "Somatosensory Assoc · C5",
+      "role": "Recognizes hydrophobic contacts, steric collisions & local energy wells",
+      "invarianceScale": 0.45,
+      "threshold": 0.48
+    },
+    {
+      "id": "t1-novelty",
+      "name": "Salience & Surprise Detector",
+      "shortLabel": "SAL-1",
+      "tier": 1,
+      "isSubcortical": false,
+      "anatomyRegion": "Anterior Insula Input · C6",
+      "role": "Flags unexpected prediction errors to recruit locus coeruleus exploration",
+      "invarianceScale": 0.48,
+      "threshold": 0.44
+    },
+    {
+      "id": "t2-symmetry",
+      "name": "Conservation & Symmetry",
+      "shortLabel": "INV-Σ",
+      "tier": 2,
+      "isSubcortical": false,
+      "anatomyRegion": "Association Cortex · Area 7a",
+      "role": "Extracts scale-invariant conservation laws, Hamiltonians & radial symmetries",
+      "invarianceScale": 0.62,
+      "threshold": 0.52
+    },
+    {
+      "id": "t2-wave",
+      "name": "Field Propagation Motif",
+      "shortLabel": "WAVE",
+      "tier": 2,
+      "isSubcortical": false,
+      "anatomyRegion": "Parieto-Occipital · Area V6A",
+      "role": "Models wave diffraction, phase superposition & barrier reflections",
+      "invarianceScale": 0.6,
+      "threshold": 0.51
+    },
+    {
+      "id": "t2-rewrite",
+      "name": "Deduction Rewrite Motif",
+      "shortLabel": "RW-⊢",
+      "tier": 2,
+      "isSubcortical": false,
+      "anatomyRegion": "Left Angular Gyrus · BA39",
+      "role": "Matches algebraic identities, inductive steps & modular equivalence patterns",
+      "invarianceScale": 0.64,
+      "threshold": 0.52
+    },
+    {
+      "id": "t2-graph",
+      "name": "Topological Invariant Motif",
+      "shortLabel": "TOPO",
+      "tier": 2,
+      "isSubcortical": false,
+      "anatomyRegion": "Intraparietal Sulcus · IPS",
+      "role": "Recognizes planar faces, Euler invariants, cliques & folding cores",
+      "invarianceScale": 0.65,
+      "threshold": 0.53
+    },
+    {
+      "id": "t2-causal",
+      "name": "Causal Intervention Motif",
+      "shortLabel": "DO(x)",
+      "tier": 2,
+      "isSubcortical": false,
+      "anatomyRegion": "Superior Temporal Sulcus",
+      "role": "Distinguishes correlation from causal intervention outcomes in the world",
+      "invarianceScale": 0.59,
+      "threshold": 0.5
+    },
+    {
+      "id": "t3-ode",
+      "name": "Differential Law Composer",
+      "shortLabel": "ODE-LAW",
+      "tier": 3,
+      "isSubcortical": false,
+      "anatomyRegion": "Parietal-Temporal · BA40",
+      "role": "Assembles symbolic differential equations & physical force laws",
+      "invarianceScale": 0.74,
+      "threshold": 0.55
+    },
+    {
+      "id": "t3-lemma",
+      "name": "Theorem & Lemma Synthesizer",
+      "shortLabel": "LEMMA",
+      "tier": 3,
+      "isSubcortical": false,
+      "anatomyRegion": "Inferior Frontal · BA44/45",
+      "role": "Chains formal proof lemmas & verifies symbolic equivalence trees",
+      "invarianceScale": 0.76,
+      "threshold": 0.56
+    },
+    {
+      "id": "t3-worldmodel",
+      "name": "Forward World Simulator",
+      "shortLabel": "SIM-W",
+      "tier": 3,
+      "isSubcortical": false,
+      "anatomyRegion": "Precuneus / Retrosplenial",
+      "role": "Predicts counterfactual spatial field evolution before physical action",
+      "invarianceScale": 0.73,
+      "threshold": 0.54
+    },
+    {
+      "id": "t3-optim",
+      "name": "Energy Landscape Navigator",
+      "shortLabel": "MIN-H",
+      "tier": 3,
+      "isSubcortical": false,
+      "anatomyRegion": "Anterior Cingulate · dACC",
+      "role": "Tracks constraint energy basins & triggers stochastic tunneling via NE",
+      "invarianceScale": 0.72,
+      "threshold": 0.55
+    },
+    {
+      "id": "t3-abstraction",
+      "name": "Cross-Domain Analogy Hub",
+      "shortLabel": "ANALOG",
+      "tier": 3,
+      "isSubcortical": false,
+      "anatomyRegion": "Rostrolateral PFC · BA10",
+      "role": "Maps structural isomorphisms between math proofs, physics & graphs",
+      "invarianceScale": 0.8,
+      "threshold": 0.57
+    },
+    {
+      "id": "t4-hypo",
+      "name": "Hypothesis Arbitration Hub",
+      "shortLabel": "dlPFC-H",
+      "tier": 4,
+      "isSubcortical": false,
+      "anatomyRegion": "Dorsolateral PFC · BA9/46",
+      "role": "Maintains competing scientific hypotheses in persistent NMDA working memory",
+      "invarianceScale": 0.86,
+      "threshold": 0.58
+    },
+    {
+      "id": "t4-plan",
+      "name": "Multi-Step Proof Planner",
+      "shortLabel": "dlPFC-P",
+      "tier": 4,
+      "isSubcortical": false,
+      "anatomyRegion": "Frontopolar Cortex · BA10",
+      "role": "Executes 5-HT-modulated long-horizon planning & subgoal decomposition",
+      "invarianceScale": 0.88,
+      "threshold": 0.59
+    },
+    {
+      "id": "t4-critic",
+      "name": "Epistemic Uncertainty Critic",
+      "shortLabel": "ACC-CR",
+      "tier": 4,
+      "isSubcortical": false,
+      "anatomyRegion": "Anterior Cingulate / Insula",
+      "role": "Computes variational free energy, falsifies flawed models & requests probes",
+      "invarianceScale": 0.85,
+      "threshold": 0.57
+    },
+    {
+      "id": "t4-meta",
+      "name": "Metacognitive Precision Gate",
+      "shortLabel": "META-G",
+      "tier": 4,
+      "isSubcortical": false,
+      "anatomyRegion": "Orbitofrontal Cortex · OFC",
+      "role": "Calibrates confidence, top-down prior gain & reward value expectations",
+      "invarianceScale": 0.89,
+      "threshold": 0.58
+    },
+    {
+      "id": "t5-workspace",
+      "name": "Global Neuronal Workspace",
+      "shortLabel": "GNW-C",
+      "tier": 5,
+      "isSubcortical": false,
+      "anatomyRegion": "Frontoparietal / Claustrum",
+      "role": "Integrates distributed cortical winners into unified conscious broadcast",
+      "invarianceScale": 0.96,
+      "threshold": 0.6
+    },
+    {
+      "id": "t5-synthesis",
+      "name": "Unified Discovery Synthesizer",
+      "shortLabel": "SYN-Ω",
+      "tier": 5,
+      "isSubcortical": false,
+      "anatomyRegion": "Prefrontal-Claustral Ignition",
+      "role": "Commits verified laws, formal proofs & optimal policies to world output",
+      "invarianceScale": 0.96,
+      "threshold": 0.61
+    },
+    {
+      "id": "sub-vta",
+      "name": "Ventral Tegmental Area (VTA)",
+      "shortLabel": "VTA · DA",
+      "tier": 0,
+      "isSubcortical": true,
+      "anatomyRegion": "Midbrain VTA / Substantia Nigra",
+      "role": "Broadcasts phasic Dopamine RPE (δ) to gate three-factor STDP & basal ganglia",
+      "invarianceScale": 0.5,
+      "threshold": 0.4
+    },
+    {
+      "id": "sub-bf",
+      "name": "Basal Forebrain (NBM)",
+      "shortLabel": "BF · ACh",
+      "tier": 0,
+      "isSubcortical": true,
+      "anatomyRegion": "Nucleus Basalis of Meynert",
+      "role": "Releases Acetylcholine to sharpen L4 sensory precision & attentional SNR",
+      "invarianceScale": 0.5,
+      "threshold": 0.4
+    },
+    {
+      "id": "sub-lc",
+      "name": "Locus Coeruleus (LC)",
+      "shortLabel": "LC · NE",
+      "tier": 0,
+      "isSubcortical": true,
+      "anatomyRegion": "Dorsal Pons · Locus Coeruleus",
+      "role": "Projects Norepinephrine globally to modulate exploration gain & network reset",
+      "invarianceScale": 0.5,
+      "threshold": 0.4
+    },
+    {
+      "id": "sub-raphe",
+      "name": "Dorsal Raphe Nuclei",
+      "shortLabel": "DRN · 5HT",
+      "tier": 0,
+      "isSubcortical": true,
+      "anatomyRegion": "Brainstem Dorsal Raphe",
+      "role": "Modulates Serotonin temporal horizon, patience & impulse inhibition",
+      "invarianceScale": 0.5,
+      "threshold": 0.4
+    },
+    {
+      "id": "sub-hipp",
+      "name": "Hippocampus (CA1 / CA3)",
+      "shortLabel": "HIPP · MEM",
+      "tier": 0,
+      "isSubcortical": true,
+      "anatomyRegion": "Medial Temporal Lobe · CA1/CA3",
+      "role": "Rapid episodic buffer & sharp-wave ripple replay for PRTM chunk consolidation",
+      "invarianceScale": 0.85,
+      "threshold": 0.45
+    },
+    {
+      "id": "sub-bg",
+      "name": "Basal Ganglia (Striatum/GPi)",
+      "shortLabel": "BG · GATE",
+      "tier": 0,
+      "isSubcortical": true,
+      "anatomyRegion": "Dorsal Striatum / Globus Pallidus",
+      "role": "Disinhibitory action & deduction step gating modulated by D1/D2 receptors",
+      "invarianceScale": 0.7,
+      "threshold": 0.46
+    }
+  ],
+  "synapticPathways": [
+    {
+      "id": "syn-0",
+      "from": "t0-signal",
+      "to": "t1-deriv",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.88
+    },
+    {
+      "id": "syn-1",
+      "from": "t1-deriv",
+      "to": "t0-signal",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6688000000000001
+    },
+    {
+      "id": "syn-2",
+      "from": "t0-signal",
+      "to": "t1-periodic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.754
+    },
+    {
+      "id": "syn-3",
+      "from": "t1-periodic",
+      "to": "t0-signal",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.57304
+    },
+    {
+      "id": "syn-4",
+      "from": "t0-signal",
+      "to": "t1-algebra",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.619
+    },
+    {
+      "id": "syn-5",
+      "from": "t1-algebra",
+      "to": "t0-signal",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.47044
+    },
+    {
+      "id": "syn-6",
+      "from": "t0-spatial",
+      "to": "t1-periodic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.88
+    },
+    {
+      "id": "syn-7",
+      "from": "t1-periodic",
+      "to": "t0-spatial",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6688000000000001
+    },
+    {
+      "id": "syn-8",
+      "from": "t0-spatial",
+      "to": "t1-deriv",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.754
+    },
+    {
+      "id": "syn-9",
+      "from": "t1-deriv",
+      "to": "t0-spatial",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.57304
+    },
+    {
+      "id": "syn-10",
+      "from": "t0-spatial",
+      "to": "t1-algebra",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.745
+    },
+    {
+      "id": "syn-11",
+      "from": "t1-algebra",
+      "to": "t0-spatial",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5662
+    },
+    {
+      "id": "syn-12",
+      "from": "t0-symbol",
+      "to": "t1-algebra",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.88
+    },
+    {
+      "id": "syn-13",
+      "from": "t1-algebra",
+      "to": "t0-symbol",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6688000000000001
+    },
+    {
+      "id": "syn-14",
+      "from": "t0-symbol",
+      "to": "t1-periodic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.745
+    },
+    {
+      "id": "syn-15",
+      "from": "t1-periodic",
+      "to": "t0-symbol",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5662
+    },
+    {
+      "id": "syn-16",
+      "from": "t0-symbol",
+      "to": "t1-logic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.745
+    },
+    {
+      "id": "syn-17",
+      "from": "t1-logic",
+      "to": "t0-symbol",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5662
+    },
+    {
+      "id": "syn-18",
+      "from": "t0-topo",
+      "to": "t1-logic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.88
+    },
+    {
+      "id": "syn-19",
+      "from": "t1-logic",
+      "to": "t0-topo",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6688000000000001
+    },
+    {
+      "id": "syn-20",
+      "from": "t0-topo",
+      "to": "t1-algebra",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.745
+    },
+    {
+      "id": "syn-21",
+      "from": "t1-algebra",
+      "to": "t0-topo",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5662
+    },
+    {
+      "id": "syn-22",
+      "from": "t0-topo",
+      "to": "t1-energy",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.745
+    },
+    {
+      "id": "syn-23",
+      "from": "t1-energy",
+      "to": "t0-topo",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5662
+    },
+    {
+      "id": "syn-24",
+      "from": "t0-error",
+      "to": "t1-energy",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.88
+    },
+    {
+      "id": "syn-25",
+      "from": "t1-energy",
+      "to": "t0-error",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6688000000000001
+    },
+    {
+      "id": "syn-26",
+      "from": "t0-error",
+      "to": "t1-novelty",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.763
+    },
+    {
+      "id": "syn-27",
+      "from": "t1-novelty",
+      "to": "t0-error",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5798800000000001
+    },
+    {
+      "id": "syn-28",
+      "from": "t0-error",
+      "to": "t1-logic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.745
+    },
+    {
+      "id": "syn-29",
+      "from": "t1-logic",
+      "to": "t0-error",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5662
+    },
+    {
+      "id": "syn-30",
+      "from": "t0-clock",
+      "to": "t1-novelty",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.88
+    },
+    {
+      "id": "syn-31",
+      "from": "t1-novelty",
+      "to": "t0-clock",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6688000000000001
+    },
+    {
+      "id": "syn-32",
+      "from": "t0-clock",
+      "to": "t1-energy",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.763
+    },
+    {
+      "id": "syn-33",
+      "from": "t1-energy",
+      "to": "t0-clock",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5798800000000001
+    },
+    {
+      "id": "syn-34",
+      "from": "t0-clock",
+      "to": "t1-logic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6279999999999999
+    },
+    {
+      "id": "syn-35",
+      "from": "t1-logic",
+      "to": "t0-clock",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.4772799999999999
+    },
+    {
+      "id": "syn-36",
+      "from": "t0-signal",
+      "to": "t0-spatial",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-37",
+      "from": "t0-spatial",
+      "to": "t0-signal",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-38",
+      "from": "t0-spatial",
+      "to": "t0-symbol",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-39",
+      "from": "t0-symbol",
+      "to": "t0-spatial",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-40",
+      "from": "t0-symbol",
+      "to": "t0-topo",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-41",
+      "from": "t0-topo",
+      "to": "t0-symbol",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-42",
+      "from": "t0-topo",
+      "to": "t0-error",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-43",
+      "from": "t0-error",
+      "to": "t0-topo",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-44",
+      "from": "t0-error",
+      "to": "t0-clock",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-45",
+      "from": "t0-clock",
+      "to": "t0-error",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-46",
+      "from": "t1-deriv",
+      "to": "t2-symmetry",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.835
+    },
+    {
+      "id": "syn-47",
+      "from": "t2-symmetry",
+      "to": "t1-deriv",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6345999999999999
+    },
+    {
+      "id": "syn-48",
+      "from": "t1-deriv",
+      "to": "t2-wave",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6910000000000001
+    },
+    {
+      "id": "syn-49",
+      "from": "t2-wave",
+      "to": "t1-deriv",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5251600000000001
+    },
+    {
+      "id": "syn-50",
+      "from": "t1-deriv",
+      "to": "t2-rewrite",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5469999999999999
+    },
+    {
+      "id": "syn-51",
+      "from": "t2-rewrite",
+      "to": "t1-deriv",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.41572
+    },
+    {
+      "id": "syn-52",
+      "from": "t1-periodic",
+      "to": "t2-wave",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.8170000000000001
+    },
+    {
+      "id": "syn-53",
+      "from": "t2-wave",
+      "to": "t1-periodic",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.62092
+    },
+    {
+      "id": "syn-54",
+      "from": "t1-periodic",
+      "to": "t2-symmetry",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.7989999999999999
+    },
+    {
+      "id": "syn-55",
+      "from": "t2-symmetry",
+      "to": "t1-periodic",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.60724
+    },
+    {
+      "id": "syn-56",
+      "from": "t1-periodic",
+      "to": "t2-rewrite",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.673
+    },
+    {
+      "id": "syn-57",
+      "from": "t2-rewrite",
+      "to": "t1-periodic",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.51148
+    },
+    {
+      "id": "syn-58",
+      "from": "t1-algebra",
+      "to": "t2-wave",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.8079999999999999
+    },
+    {
+      "id": "syn-59",
+      "from": "t2-wave",
+      "to": "t1-algebra",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.61408
+    },
+    {
+      "id": "syn-60",
+      "from": "t1-algebra",
+      "to": "t2-rewrite",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.8079999999999999
+    },
+    {
+      "id": "syn-61",
+      "from": "t2-rewrite",
+      "to": "t1-algebra",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.61408
+    },
+    {
+      "id": "syn-62",
+      "from": "t1-algebra",
+      "to": "t2-symmetry",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.664
+    },
+    {
+      "id": "syn-63",
+      "from": "t2-symmetry",
+      "to": "t1-algebra",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.50464
+    },
+    {
+      "id": "syn-64",
+      "from": "t1-logic",
+      "to": "t2-rewrite",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.8170000000000001
+    },
+    {
+      "id": "syn-65",
+      "from": "t2-rewrite",
+      "to": "t1-logic",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.62092
+    },
+    {
+      "id": "syn-66",
+      "from": "t1-logic",
+      "to": "t2-graph",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.7989999999999999
+    },
+    {
+      "id": "syn-67",
+      "from": "t2-graph",
+      "to": "t1-logic",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.60724
+    },
+    {
+      "id": "syn-68",
+      "from": "t1-logic",
+      "to": "t2-wave",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.673
+    },
+    {
+      "id": "syn-69",
+      "from": "t2-wave",
+      "to": "t1-logic",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.51148
+    },
+    {
+      "id": "syn-70",
+      "from": "t1-energy",
+      "to": "t2-graph",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.8260000000000001
+    },
+    {
+      "id": "syn-71",
+      "from": "t2-graph",
+      "to": "t1-energy",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6277600000000001
+    },
+    {
+      "id": "syn-72",
+      "from": "t1-energy",
+      "to": "t2-causal",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.799
+    },
+    {
+      "id": "syn-73",
+      "from": "t2-causal",
+      "to": "t1-energy",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.60724
+    },
+    {
+      "id": "syn-74",
+      "from": "t1-energy",
+      "to": "t2-rewrite",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.682
+    },
+    {
+      "id": "syn-75",
+      "from": "t2-rewrite",
+      "to": "t1-energy",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.51832
+    },
+    {
+      "id": "syn-76",
+      "from": "t1-novelty",
+      "to": "t2-causal",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.844
+    },
+    {
+      "id": "syn-77",
+      "from": "t2-causal",
+      "to": "t1-novelty",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.64144
+    },
+    {
+      "id": "syn-78",
+      "from": "t1-novelty",
+      "to": "t2-graph",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.7090000000000001
+    },
+    {
+      "id": "syn-79",
+      "from": "t2-graph",
+      "to": "t1-novelty",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5388400000000001
+    },
+    {
+      "id": "syn-80",
+      "from": "t1-novelty",
+      "to": "t2-rewrite",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.565
+    },
+    {
+      "id": "syn-81",
+      "from": "t2-rewrite",
+      "to": "t1-novelty",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.42939999999999995
+    },
+    {
+      "id": "syn-82",
+      "from": "t1-deriv",
+      "to": "t1-periodic",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-83",
+      "from": "t1-periodic",
+      "to": "t1-deriv",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-84",
+      "from": "t1-periodic",
+      "to": "t1-algebra",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-85",
+      "from": "t1-algebra",
+      "to": "t1-periodic",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-86",
+      "from": "t1-algebra",
+      "to": "t1-logic",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-87",
+      "from": "t1-logic",
+      "to": "t1-algebra",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-88",
+      "from": "t1-logic",
+      "to": "t1-energy",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-89",
+      "from": "t1-energy",
+      "to": "t1-logic",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-90",
+      "from": "t1-energy",
+      "to": "t1-novelty",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-91",
+      "from": "t1-novelty",
+      "to": "t1-energy",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-92",
+      "from": "t2-symmetry",
+      "to": "t3-ode",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.88
+    },
+    {
+      "id": "syn-93",
+      "from": "t3-ode",
+      "to": "t2-symmetry",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6688000000000001
+    },
+    {
+      "id": "syn-94",
+      "from": "t2-symmetry",
+      "to": "t3-lemma",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.727
+    },
+    {
+      "id": "syn-95",
+      "from": "t3-lemma",
+      "to": "t2-symmetry",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.55252
+    },
+    {
+      "id": "syn-96",
+      "from": "t2-symmetry",
+      "to": "t3-worldmodel",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.583
+    },
+    {
+      "id": "syn-97",
+      "from": "t3-worldmodel",
+      "to": "t2-symmetry",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.44308
+    },
+    {
+      "id": "syn-98",
+      "from": "t2-wave",
+      "to": "t3-lemma",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.871
+    },
+    {
+      "id": "syn-99",
+      "from": "t3-lemma",
+      "to": "t2-wave",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.66196
+    },
+    {
+      "id": "syn-100",
+      "from": "t2-wave",
+      "to": "t3-ode",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.736
+    },
+    {
+      "id": "syn-101",
+      "from": "t3-ode",
+      "to": "t2-wave",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.55936
+    },
+    {
+      "id": "syn-102",
+      "from": "t2-wave",
+      "to": "t3-worldmodel",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.727
+    },
+    {
+      "id": "syn-103",
+      "from": "t3-worldmodel",
+      "to": "t2-wave",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.55252
+    },
+    {
+      "id": "syn-104",
+      "from": "t2-rewrite",
+      "to": "t3-worldmodel",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.871
+    },
+    {
+      "id": "syn-105",
+      "from": "t3-worldmodel",
+      "to": "t2-rewrite",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.66196
+    },
+    {
+      "id": "syn-106",
+      "from": "t2-rewrite",
+      "to": "t3-lemma",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.745
+    },
+    {
+      "id": "syn-107",
+      "from": "t3-lemma",
+      "to": "t2-rewrite",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5662
+    },
+    {
+      "id": "syn-108",
+      "from": "t2-rewrite",
+      "to": "t3-optim",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.727
+    },
+    {
+      "id": "syn-109",
+      "from": "t3-optim",
+      "to": "t2-rewrite",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.55252
+    },
+    {
+      "id": "syn-110",
+      "from": "t2-graph",
+      "to": "t3-optim",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.871
+    },
+    {
+      "id": "syn-111",
+      "from": "t3-optim",
+      "to": "t2-graph",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.66196
+    },
+    {
+      "id": "syn-112",
+      "from": "t2-graph",
+      "to": "t3-worldmodel",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.745
+    },
+    {
+      "id": "syn-113",
+      "from": "t3-worldmodel",
+      "to": "t2-graph",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5662
+    },
+    {
+      "id": "syn-114",
+      "from": "t2-graph",
+      "to": "t3-abstraction",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.7360000000000001
+    },
+    {
+      "id": "syn-115",
+      "from": "t3-abstraction",
+      "to": "t2-graph",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5593600000000001
+    },
+    {
+      "id": "syn-116",
+      "from": "t2-causal",
+      "to": "t3-abstraction",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.871
+    },
+    {
+      "id": "syn-117",
+      "from": "t3-abstraction",
+      "to": "t2-causal",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.66196
+    },
+    {
+      "id": "syn-118",
+      "from": "t2-causal",
+      "to": "t3-optim",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.7540000000000001
+    },
+    {
+      "id": "syn-119",
+      "from": "t3-optim",
+      "to": "t2-causal",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5730400000000001
+    },
+    {
+      "id": "syn-120",
+      "from": "t2-causal",
+      "to": "t3-worldmodel",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6100000000000001
+    },
+    {
+      "id": "syn-121",
+      "from": "t3-worldmodel",
+      "to": "t2-causal",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.46360000000000007
+    },
+    {
+      "id": "syn-122",
+      "from": "t2-symmetry",
+      "to": "t2-wave",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-123",
+      "from": "t2-wave",
+      "to": "t2-symmetry",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-124",
+      "from": "t2-wave",
+      "to": "t2-rewrite",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-125",
+      "from": "t2-rewrite",
+      "to": "t2-wave",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-126",
+      "from": "t2-rewrite",
+      "to": "t2-graph",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-127",
+      "from": "t2-graph",
+      "to": "t2-rewrite",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-128",
+      "from": "t2-graph",
+      "to": "t2-causal",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-129",
+      "from": "t2-causal",
+      "to": "t2-graph",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-130",
+      "from": "t3-ode",
+      "to": "t4-hypo",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.835
+    },
+    {
+      "id": "syn-131",
+      "from": "t4-hypo",
+      "to": "t3-ode",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6345999999999999
+    },
+    {
+      "id": "syn-132",
+      "from": "t3-ode",
+      "to": "t4-plan",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.664
+    },
+    {
+      "id": "syn-133",
+      "from": "t4-plan",
+      "to": "t3-ode",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.50464
+    },
+    {
+      "id": "syn-134",
+      "from": "t3-lemma",
+      "to": "t4-plan",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.817
+    },
+    {
+      "id": "syn-135",
+      "from": "t4-plan",
+      "to": "t3-lemma",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6209199999999999
+    },
+    {
+      "id": "syn-136",
+      "from": "t3-lemma",
+      "to": "t4-hypo",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.772
+    },
+    {
+      "id": "syn-137",
+      "from": "t4-hypo",
+      "to": "t3-lemma",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.58672
+    },
+    {
+      "id": "syn-138",
+      "from": "t3-worldmodel",
+      "to": "t4-critic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.799
+    },
+    {
+      "id": "syn-139",
+      "from": "t4-critic",
+      "to": "t3-worldmodel",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.60724
+    },
+    {
+      "id": "syn-140",
+      "from": "t3-worldmodel",
+      "to": "t4-plan",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.7989999999999999
+    },
+    {
+      "id": "syn-141",
+      "from": "t4-plan",
+      "to": "t3-worldmodel",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.60724
+    },
+    {
+      "id": "syn-142",
+      "from": "t3-optim",
+      "to": "t4-critic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.817
+    },
+    {
+      "id": "syn-143",
+      "from": "t4-critic",
+      "to": "t3-optim",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6209199999999999
+    },
+    {
+      "id": "syn-144",
+      "from": "t3-optim",
+      "to": "t4-meta",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.79
+    },
+    {
+      "id": "syn-145",
+      "from": "t4-meta",
+      "to": "t3-optim",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6004
+    },
+    {
+      "id": "syn-146",
+      "from": "t3-abstraction",
+      "to": "t4-meta",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.8350000000000001
+    },
+    {
+      "id": "syn-147",
+      "from": "t4-meta",
+      "to": "t3-abstraction",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.6346
+    },
+    {
+      "id": "syn-148",
+      "from": "t3-abstraction",
+      "to": "t4-critic",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.682
+    },
+    {
+      "id": "syn-149",
+      "from": "t4-critic",
+      "to": "t3-abstraction",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.51832
+    },
+    {
+      "id": "syn-150",
+      "from": "t3-ode",
+      "to": "t3-lemma",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-151",
+      "from": "t3-lemma",
+      "to": "t3-ode",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-152",
+      "from": "t3-lemma",
+      "to": "t3-worldmodel",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-153",
+      "from": "t3-worldmodel",
+      "to": "t3-lemma",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-154",
+      "from": "t3-worldmodel",
+      "to": "t3-optim",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-155",
+      "from": "t3-optim",
+      "to": "t3-worldmodel",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-156",
+      "from": "t3-optim",
+      "to": "t3-abstraction",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-157",
+      "from": "t3-abstraction",
+      "to": "t3-optim",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-158",
+      "from": "t4-hypo",
+      "to": "t5-workspace",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.745
+    },
+    {
+      "id": "syn-159",
+      "from": "t5-workspace",
+      "to": "t4-hypo",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5662
+    },
+    {
+      "id": "syn-160",
+      "from": "t4-hypo",
+      "to": "t5-synthesis",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.538
+    },
+    {
+      "id": "syn-161",
+      "from": "t5-synthesis",
+      "to": "t4-hypo",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.40888
+    },
+    {
+      "id": "syn-162",
+      "from": "t4-plan",
+      "to": "t5-workspace",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.844
+    },
+    {
+      "id": "syn-163",
+      "from": "t5-workspace",
+      "to": "t4-plan",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.64144
+    },
+    {
+      "id": "syn-164",
+      "from": "t4-plan",
+      "to": "t5-synthesis",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.709
+    },
+    {
+      "id": "syn-165",
+      "from": "t5-synthesis",
+      "to": "t4-plan",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.53884
+    },
+    {
+      "id": "syn-166",
+      "from": "t4-critic",
+      "to": "t5-synthesis",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.871
+    },
+    {
+      "id": "syn-167",
+      "from": "t5-synthesis",
+      "to": "t4-critic",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.66196
+    },
+    {
+      "id": "syn-168",
+      "from": "t4-critic",
+      "to": "t5-workspace",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.682
+    },
+    {
+      "id": "syn-169",
+      "from": "t5-workspace",
+      "to": "t4-critic",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.51832
+    },
+    {
+      "id": "syn-170",
+      "from": "t4-meta",
+      "to": "t5-synthesis",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.736
+    },
+    {
+      "id": "syn-171",
+      "from": "t5-synthesis",
+      "to": "t4-meta",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.55936
+    },
+    {
+      "id": "syn-172",
+      "from": "t4-meta",
+      "to": "t5-workspace",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.5289999999999999
+    },
+    {
+      "id": "syn-173",
+      "from": "t5-workspace",
+      "to": "t4-meta",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.40203999999999995
+    },
+    {
+      "id": "syn-174",
+      "from": "t4-hypo",
+      "to": "t4-plan",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-175",
+      "from": "t4-plan",
+      "to": "t4-hypo",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-176",
+      "from": "t4-plan",
+      "to": "t4-critic",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-177",
+      "from": "t4-critic",
+      "to": "t4-plan",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-178",
+      "from": "t4-critic",
+      "to": "t4-meta",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-179",
+      "from": "t4-meta",
+      "to": "t4-critic",
+      "type": "lateral-inhib",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.55
+    },
+    {
+      "id": "syn-180",
+      "from": "t5-workspace",
+      "to": "t5-synthesis",
+      "type": "feedforward",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.92
+    },
+    {
+      "id": "syn-181",
+      "from": "t5-synthesis",
+      "to": "t5-workspace",
+      "type": "feedback",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.85
+    },
+    {
+      "id": "syn-182",
+      "from": "sub-vta",
+      "to": "t4-hypo",
+      "type": "modulatory",
+      "neurotransmitter": "dopamine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-183",
+      "from": "sub-vta",
+      "to": "t4-meta",
+      "type": "modulatory",
+      "neurotransmitter": "dopamine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-184",
+      "from": "sub-vta",
+      "to": "t3-optim",
+      "type": "modulatory",
+      "neurotransmitter": "dopamine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-185",
+      "from": "sub-vta",
+      "to": "sub-bg",
+      "type": "modulatory",
+      "neurotransmitter": "dopamine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-186",
+      "from": "sub-vta",
+      "to": "t5-synthesis",
+      "type": "modulatory",
+      "neurotransmitter": "dopamine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-187",
+      "from": "sub-bf",
+      "to": "t0-signal",
+      "type": "modulatory",
+      "neurotransmitter": "acetylcholine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-188",
+      "from": "sub-bf",
+      "to": "t0-symbol",
+      "type": "modulatory",
+      "neurotransmitter": "acetylcholine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-189",
+      "from": "sub-bf",
+      "to": "t1-deriv",
+      "type": "modulatory",
+      "neurotransmitter": "acetylcholine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-190",
+      "from": "sub-bf",
+      "to": "t1-algebra",
+      "type": "modulatory",
+      "neurotransmitter": "acetylcholine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-191",
+      "from": "sub-bf",
+      "to": "t2-rewrite",
+      "type": "modulatory",
+      "neurotransmitter": "acetylcholine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-192",
+      "from": "sub-lc",
+      "to": "t1-novelty",
+      "type": "modulatory",
+      "neurotransmitter": "norepinephrine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-193",
+      "from": "sub-lc",
+      "to": "t3-optim",
+      "type": "modulatory",
+      "neurotransmitter": "norepinephrine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-194",
+      "from": "sub-lc",
+      "to": "t4-critic",
+      "type": "modulatory",
+      "neurotransmitter": "norepinephrine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-195",
+      "from": "sub-lc",
+      "to": "t5-workspace",
+      "type": "modulatory",
+      "neurotransmitter": "norepinephrine",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-196",
+      "from": "sub-raphe",
+      "to": "t4-plan",
+      "type": "modulatory",
+      "neurotransmitter": "serotonin",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-197",
+      "from": "sub-raphe",
+      "to": "t4-critic",
+      "type": "modulatory",
+      "neurotransmitter": "serotonin",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-198",
+      "from": "sub-raphe",
+      "to": "t3-lemma",
+      "type": "modulatory",
+      "neurotransmitter": "serotonin",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-199",
+      "from": "sub-raphe",
+      "to": "t2-symmetry",
+      "type": "modulatory",
+      "neurotransmitter": "serotonin",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-200",
+      "from": "sub-hipp",
+      "to": "t2-rewrite",
+      "type": "hippocampal",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-201",
+      "from": "sub-hipp",
+      "to": "t3-lemma",
+      "type": "hippocampal",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-202",
+      "from": "sub-hipp",
+      "to": "t3-worldmodel",
+      "type": "hippocampal",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-203",
+      "from": "sub-hipp",
+      "to": "t4-hypo",
+      "type": "hippocampal",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-204",
+      "from": "sub-hipp",
+      "to": "t5-workspace",
+      "type": "hippocampal",
+      "neurotransmitter": "glutamate",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-205",
+      "from": "sub-bg",
+      "to": "t4-plan",
+      "type": "gating",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-206",
+      "from": "sub-bg",
+      "to": "t4-hypo",
+      "type": "gating",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-207",
+      "from": "sub-bg",
+      "to": "t5-synthesis",
+      "type": "gating",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.72
+    },
+    {
+      "id": "syn-208",
+      "from": "sub-bg",
+      "to": "t3-ode",
+      "type": "gating",
+      "neurotransmitter": "gaba",
+      "baseWeight": 0.72
+    }
+  ]
+}
