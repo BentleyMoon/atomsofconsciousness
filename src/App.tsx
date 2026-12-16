@@ -151,7 +151,7 @@ export default function App() {
 
       <footer className="border-t border-slate-800/70 bg-[#05080f]/80 px-6 py-2.5 text-center text-[11px] text-slate-500">
         <span>
-          Between the Atoms of Consciousness · Distributed Neuromorphic Simulation (Kurzweil PRTM · Laminar L1–L6 BAC · AMPA/NMDA/GABA · VTA/LC/BF/DRN Neuromodulation)
+          Between the Atoms of Consciousness · Built randomly at a Google event on their PC · Distributed Neuromorphic Simulation (Kurzweil PRTM · L1–L6 BAC · AMPA/NMDA/GABA)
         </span>
         <span className="mx-2 text-slate-700">|</span>
         <a
@@ -159,7 +159,7 @@ export default function App() {
           download="between-the-atoms-of-consciousness-src.zip"
           className="font-mono-tech text-sky-400 underline decoration-sky-500/40 underline-offset-2 hover:text-sky-300"
         >
-          MIT Open Source · Download Full Source (.zip)
+          MIT Open Source · Download Source & Data (.zip)
         </a>
       </footer>
     </div>
