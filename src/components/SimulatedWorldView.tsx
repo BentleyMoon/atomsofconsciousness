@@ -261,7 +261,7 @@ export function SimulatedWorldView({
                   </span>
                   {runState.verified && (
                     <span className="flex items-center gap-1 rounded bg-emerald-500/20 px-2 py-0.5 font-mono-tech text-[10px] font-semibold text-emerald-300">
-                      <CheckCircle2 className="h-3 w-3" /> VERIFIED SOLVED
+                      <CheckCircle2 className="h-3 w-3" /> TASK CHECK PASSED
                     </span>
                   )}
                 </div>
@@ -360,7 +360,7 @@ export function SimulatedWorldView({
                 </div>
               </div>
               <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-2.5">
-                <div className="text-[10px] text-slate-400">Synaptic Energy</div>
+                <div className="text-[10px] text-slate-400">Modeled energy</div>
                 <div className="mt-0.5 text-lg font-bold text-lime-300">
                   {runState.energyMicroJoules.toFixed(3)} µJ
                 </div>

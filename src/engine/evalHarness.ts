@@ -70,7 +70,7 @@ export function buildEvalProfiles(currentLabNeuro: NeurochemistryState): EvalPro
 
 /**
  * Evaluates a single (profile, problem) pair across deterministic seeds and averages results
- * for statistically reliable metrics.
+ * for comparison within this simulation.
  */
 export function evaluateSingleTask(
   profile: EvalProfile,
@@ -115,7 +115,7 @@ export function evaluateSingleTask(
   const meanEnergy = energySum / n;
   const meanFreeEnergy = freeEnergySum / n;
 
-  // Dense GPU equivalent baseline: ~45x-90x higher energy per reasoning cycle (~12 mJ/task vs ~0.12 uJ)
+  // Assumed comparison budget. The simulator has no hardware power measurements.
   const denseGpuEquivalentMicroJoules = problem.maxSteps * 0.42;
 
   const status: EvalTaskResult['status'] =
@@ -207,14 +207,18 @@ export function runFullEvaluationSync(
 export function generateEvalMarkdownReport(summaries: EvalProfileSummary[]): string {
   const timestamp = new Date().toISOString();
   const lines: string[] = [
-    '# Between the Atoms of Consciousness — Neuromorphic Cognitive Evaluation Report',
+    '# Between the Atoms of Consciousness — Simulation results',
     '',
     `Generated: ${timestamp}`,
-    `Benchmark Suite: 12 Verifiable Mathematical & Scientific Simulated-World Tasks across 4 Domains`,
+    `Benchmark Suite: 12 simulated tasks in four domains`,
     '',
-    '## Executive Comparison Matrix',
+    'Each task passes if two of three seeds meet the verification rule or mean accuracy reaches 0.88. The example output comes from the best seed. Proof tasks use supplied steps.',
     '',
-    '| Profile | Overall Score | Solve Rate | Mean Accuracy | Avg Cycles | Branching σ | Synaptic Energy (µJ) | Efficiency vs Dense |',
+    'Energy uses simulated events at 22 pJ each. The comparison assumes 0.42 µJ per allowed step. The ratio compares the assumed budget with modeled usage. No hardware power was measured.',
+    '',
+    '## Results by profile',
+    '',
+    '| Profile | Overall Score | Task pass rate | Mean Accuracy | Avg Cycles | Branching σ | Modeled energy (µJ) | Assumed budget / model |',
     '|---|---:|---:|---:|---:|---:|---:|---:|',
   ];
 
@@ -225,7 +229,7 @@ export function generateEvalMarkdownReport(summaries: EvalProfileSummary[]): str
   }
 
   lines.push('', '## Domain Breakdown (Score / 100)', '');
-  lines.push('| Profile | Symbolic Physics | Formal Proofs | Causal World | Combinatorial Opt |');
+  lines.push('| Profile | Symbolic Physics | Proof steps | Causal World | Combinatorial Opt |');
   lines.push('|---|---:|---:|---:|---:|');
   for (const s of summaries) {
     lines.push(
@@ -236,7 +240,7 @@ export function generateEvalMarkdownReport(summaries: EvalProfileSummary[]): str
   const primary = summaries[0];
   if (primary) {
     lines.push('', `## Detailed Task Ledger (${primary.profile.name})`, '');
-    lines.push('| Domain | Task | Status | Accuracy | Cycles | Discovered Solution | Ground Truth |');
+    lines.push('| Domain | Task | Status | Accuracy | Cycles | Best example | Target |');
     lines.push('|---|---|---|---:|---:|---|---|');
     for (const r of primary.results) {
       lines.push(

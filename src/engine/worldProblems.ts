@@ -19,11 +19,11 @@ export const DOMAIN_META: Record<
     corticalFocus: ['t0-signal', 't1-deriv', 't1-periodic', 't2-symmetry', 't3-ode', 't4-hypo'],
   },
   'math-proof': {
-    name: 'Formal Mathematical Proof Synthesis',
-    shortName: 'Formal Proofs',
+    name: 'Proof-step selection',
+    shortName: 'Proof steps',
     color: '#fbbf24',
     description:
-      'Construct verified multi-step deductive proof trees using bidirectional PRTM goal biasing and hippocampal lemma chunking.',
+      'Select steps from supplied rules to reach a target. The simulator checks progress through the rules.',
     corticalFocus: ['t0-symbol', 't1-algebra', 't1-logic', 't2-rewrite', 't3-lemma', 't4-plan'],
   },
   'causal-world': {
@@ -155,7 +155,7 @@ export const WORLD_PROBLEMS: WorldProblem[] = [
     difficulty: 'Graduate',
     description:
       'Derive Euler’s polyhedral invariant for any connected planar graph by chaining spanning-tree base invariants with cycle-edge face splits while pruning dead-end graph rewrites.',
-    targetObjective: 'Synthesize verified 5-step formal proof tree to V − E + F = 2 (Q.E.D.)',
+    targetObjective: 'Follow the five supplied steps to V − E + F = 2',
     groundTruthFormula: '∀ connected planar G: V − E + F = 2',
     maxSteps: 16,
     config: {
@@ -246,7 +246,7 @@ export const WORLD_PROBLEMS: WorldProblem[] = [
     difficulty: 'Frontier',
     description:
       'Prove that n³ − n is divisible by 6 for every integer n by combining algebraic factorization, consecutive-residue pigeonhole lemmas, and coprime multiplicative closure.',
-    targetObjective: 'Complete verified 5-step deductive chain proving n³ − n ≡ 0 (mod 6)',
+    targetObjective: 'Follow five supplied steps to n³ − n ≡ 0 (mod 6)',
     groundTruthFormula: '∀n ∈ ℤ: n³ − n ≡ 0 (mod 6)',
     maxSteps: 17,
     config: {

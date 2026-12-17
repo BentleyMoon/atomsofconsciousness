@@ -147,14 +147,13 @@ export function EvalSuiteView({
             <div className="flex items-center gap-2">
               <BarChart3 className="h-5 w-5 text-sky-400" />
               <h2 className="font-display text-lg font-semibold text-white">
-                Capstone Neuromorphic Research & Mathematics Eval Suite
+                Simulation benchmark
               </h2>
             </div>
             <p className="mt-1 text-xs leading-relaxed text-slate-300">
-              Evaluates the distributed machine mind across <strong className="text-sky-200">12 verifiable complex tasks</strong>{' '}
-              (3-seed averages) spanning Symbolic Physics Law Discovery, Formal Mathematical Proofs, Causal Wave Field
-              Modeling, and NP-Hard Biophysical Folding / 3-SAT — quantifying how Kurzweil’s top-down PRTM feedback,
-              neuromodulators, and E/I criticality drive cognitive performance and neuromorphic energy efficiency.
+              Each profile runs 12 tasks with three seeds per task. A task passes if two runs meet the verification
+              rule or mean accuracy reaches 88%. The energy ratio divides an assumed budget of 0.42 µJ per allowed
+              step by the modeled energy. No hardware power was measured.
             </p>
           </div>
 
@@ -237,7 +236,7 @@ export function EvalSuiteView({
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <div className="neuro-panel rounded-2xl p-4">
             <div className="flex items-center justify-between text-xs text-slate-400">
-              <span>Top Cognitive Score</span>
+              <span>Highest simulation score</span>
               <Award className="h-4 w-4 text-sky-400" />
             </div>
             <div className="mt-1 font-mono-tech text-2xl font-bold text-white">
@@ -249,7 +248,7 @@ export function EvalSuiteView({
 
           <div className="neuro-panel rounded-2xl p-4">
             <div className="flex items-center justify-between text-xs text-slate-400">
-              <span>Verified Pass Rate</span>
+              <span>Task pass rate</span>
               <Check className="h-4 w-4 text-emerald-400" />
             </div>
             <div className="mt-1 font-mono-tech text-2xl font-bold text-emerald-300">
@@ -262,14 +261,14 @@ export function EvalSuiteView({
 
           <div className="neuro-panel rounded-2xl p-4">
             <div className="flex items-center justify-between text-xs text-slate-400">
-              <span>Neuromorphic Energy Gain</span>
+              <span>Budget / modeled energy</span>
               <Zap className="h-4 w-4 text-lime-400" />
             </div>
             <div className="mt-1 font-mono-tech text-2xl font-bold text-lime-300">
               {leader.energyEfficiencyGainX.toFixed(0)}×
             </div>
             <div className="mt-0.5 text-[11px] text-slate-400">
-              {leader.totalEnergyMicroJoules.toFixed(2)} µJ total (event-driven 22 pJ/syn)
+              {leader.totalEnergyMicroJoules.toFixed(2)} µJ at 22 pJ per simulated event
             </div>
           </div>
 
@@ -367,7 +366,7 @@ export function EvalSuiteView({
             <div className="neuro-panel rounded-2xl p-4">
               <div className="mb-2 flex items-center justify-between">
                 <h3 className="font-display text-sm font-semibold text-slate-100">
-                  Empirical Phase Curve: Branching Ratio (σ) vs. Research Score
+                  Branching ratio (σ) and simulation score
                 </h3>
                 <span className="font-mono-tech text-[10px] text-emerald-300">
                   Peak Performance at σ ≈ 1.0
@@ -385,10 +384,10 @@ export function EvalSuiteView({
           <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
             <div>
               <h3 className="font-display text-sm font-semibold text-slate-100">
-                Verifiable Per-Task Evaluation Ledger (12 Complex Benchmarks)
+                Results for each task
               </h3>
               <p className="text-[11px] text-slate-400">
-                Inspect exact discovered formulas, formal proofs, wave coherence, and ground-state folds — or jump straight into the live Simulated World.
+                Each row shows the best example from three seeds alongside the mean accuracy. Proof tasks use supplied steps.
               </p>
             </div>
 
@@ -427,8 +426,8 @@ export function EvalSuiteView({
                   <th className="py-2 px-2">Status</th>
                   <th className="py-2 px-2 text-right">Accuracy</th>
                   <th className="py-2 px-2 text-right">Cycles</th>
-                  <th className="py-2 px-2 text-right">Energy</th>
-                  <th className="py-2 px-3">Discovered Solution</th>
+                  <th className="py-2 px-2 text-right">Modeled energy</th>
+                  <th className="py-2 px-3">Best example</th>
                   <th className="py-2 pl-2 text-right">World</th>
                 </tr>
               </thead>
@@ -501,7 +500,7 @@ function CognitiveRadarChart({ summaries }: { summaries: EvalProfileSummary[] })
     { key: 'causal', label: 'Causal World', anchor: 'start' as const },
     { key: 'opt', label: 'Comb. Opt', anchor: 'middle' as const },
     { key: 'crit', label: 'Criticality', anchor: 'end' as const },
-    { key: 'eff', label: 'Efficiency', anchor: 'end' as const },
+    { key: 'eff', label: 'Energy ratio', anchor: 'end' as const },
   ];
   const cx = 195;
   const cy = 152;

@@ -1,13 +1,17 @@
 > *Built and open-sourced randomly at a Google event on their PC (December 16, 2026).*
 
-# Between the Atoms of Consciousness — Neuromorphic Cognitive Evaluation Report
+# Between the Atoms of Consciousness — Simulation results
 
 Generated: 2026-12-16T21:06:37.919Z
-Benchmark Suite: 12 Verifiable Mathematical & Scientific Simulated-World Tasks across 4 Domains
+Benchmark Suite: 12 simulated tasks in four domains
 
-## Executive Comparison Matrix
+Each task passes if two of three seeds meet the verification rule or mean accuracy reaches 0.88. The example output comes from the best seed. Proof tasks use supplied steps.
 
-| Profile | Overall Score | Solve Rate | Mean Accuracy | Avg Cycles | Branching σ | Synaptic Energy (µJ) | Efficiency vs Dense |
+Energy uses simulated events at 22 pJ each. The comparison assumes 0.42 µJ per allowed step. The ratio compares the assumed budget with modeled usage. No hardware power was measured.
+
+## Results by profile
+
+| Profile | Overall Score | Task pass rate | Mean Accuracy | Avg Cycles | Branching σ | Modeled energy (µJ) | Assumed budget / model |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Balanced Neuromorphic Mind (Full PRTM) | **89/100** | 83% | 92.2% | 22.4 | 1.01 | 1.312 µJ | 155× |
 | Ablation · No Top-Down PRTM Feedback | **83/100** | 75% | 86.9% | 28.8 | 1.04 | 1.550 µJ | 131× |
@@ -18,7 +22,7 @@ Benchmark Suite: 12 Verifiable Mathematical & Scientific Simulated-World Tasks a
 
 ## Domain Breakdown (Score / 100)
 
-| Profile | Symbolic Physics | Formal Proofs | Causal World | Combinatorial Opt |
+| Profile | Symbolic Physics | Proof steps | Causal World | Combinatorial Opt |
 |---|---:|---:|---:|---:|
 | Balanced Mind | 95 | 100 | 87 | 87 |
 | No Top-Down | 82 | 96 | 85 | 84 |
@@ -29,7 +33,7 @@ Benchmark Suite: 12 Verifiable Mathematical & Scientific Simulated-World Tasks a
 
 ## Detailed Task Ledger (Balanced Neuromorphic Mind (Full PRTM))
 
-| Domain | Task | Status | Accuracy | Cycles | Discovered Solution | Ground Truth |
+| Domain | Task | Status | Accuracy | Cycles | Best example | Target |
 |---|---|---|---:|---:|---|---|
 | symbolic-physics | Damped Harmonic Oscillator ODE | **PASS** | 100.0% | 35/44 | `ẍ = -2.13·x - 0.36·v - 0.22·sin(x)` | `ẍ = -2.25·x - 0.35·v` |
 | symbolic-physics | Inverse-Square Orbital Gravity | **PASS** | 94.5% | 48/48 | `a(r) = -0.22·1/r - 4.45·1/r²` | `a(r) = -4.50·r⁻²` |
